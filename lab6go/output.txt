@@ -1,0 +1,5 @@
+[worker 1] "Go concurrency" -> "ycnerrucnoc oG"
+[worker 1] "worker pool example" -> "elpmaxe loop rekrow"
+[worker 1] "lab six" -> "xis bal"
+[worker 1] "the end" -> "dne eht"
+[worker 2] "hello world" -> "dlrow olleh"
