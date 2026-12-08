@@ -1,0 +1,18 @@
+Создание пользователя (POST)
+curl.exe -X POST http://localhost:8080/users -H "Content-Type: application/json" -d '{\"name\":\"Alice\",\"email\":\"alice@example.com\",\"age\":30}'
+Получение списка всех пользователей (GET)
+curl.exe http://localhost:8080/users
+Получение пользователя по ID (GET)
+curl.exe http://localhost:8080/users/1
+Проверка валидации (отправляем плохие данные)
+curl.exe -X POST http://localhost:8080/users -H "Content-Type: application/json" -d '{\"name\":\"A\",\"email\":\"not-an-email\",\"age\":-5}'
+Обновление данных пользователя (PUT)
+curl.exe -X PUT http://localhost:8080/users/1 -H "Content-Type: application/json" -d '{\"name\":\"Alice Cooper\",\"email\":\"alice@example.com\",\"age\":31}'
+Фильтрация и пагинация (GET)
+curl.exe "http://localhost:8080/users?name=cooper&min_age=20&limit=5"
+Удаление пользователя (DELETE)
+curl.exe -X DELETE http://localhost:8080/users/1 -i
+Проверка, что удаление сработало
+curl.exe http://localhost:8080/users/1
+Запуск Unit-тестов
+go test ./...
